@@ -1,0 +1,9 @@
+{
+  "name": "goutham-skills",
+  "description": "Goutham's skills for Claude Code: test, fix and ship real projects.",
+  "author": { "name": "Goutham", "url": "https://github.com/g7hm" },
+  "homepage": "https://github.com/g7hm/skills-by-goutham",
+  "repository": "https://github.com/g7hm/skills-by-goutham",
+  "keywords": ["skills", "qa", "testing", "playwright"],
+  "skills": ["./skills/engineering/"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "goutham",
+  "owner": { "name": "Goutham", "url": "https://github.com/g7hm" },
+  "description": "Goutham's skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "goutham-skills",
+      "source": "./",
+      "description": "Goutham's skills for Claude Code: test, fix and ship real projects.",
+      "category": "engineering"
+    }
+  ]
+}
